@@ -1,6 +1,6 @@
-# Application de calcul scientifique PRO
+# Application de calcul scientifique PRO - LPN-MS
 
-Application web Streamlit permettant d'effectuer des calculs scientifiques et des simulations en physique, mathématiques et automatique.
+Application web Streamlit permettant d'effectuer des calculs scientifiques et des simulations en physique, mathématiques et automatique. LPN-MS (Laboratoire de Physique Numérique et Modélisation Scientifique) offre un environnement interactif pour l'exploration scientifique.
 
 ## Installation
 

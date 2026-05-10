@@ -2,7 +2,7 @@
 ╔══════════════════════════════════════════════════════════════╗
 ║                                                              ║
 ║  APPLICATION DE CALCUL SCIENTIFIQUE PRO                     ║
-║  Simulation Avancée • Laboratoire Quantique                 ║
+║  Simulation Avancée • Laboratoire de Physique Numérique et Modélisation Scientifique ║
 ║  Version: 2.0.0 | Mode: Production                          ║
 ║                                                              ║
 ╚══════════════════════════════════════════════════════════════╝
@@ -27,14 +27,14 @@ logger = logging.getLogger(__name__)
 #  CONFIG PAGE - Streamlit
 # ─────────────────────────────────────────
 st.set_page_config(
-    page_title="Calcul Scientifique PRO",
-    page_icon="⚛️",
+    page_title="Calcul Scientifique PRO - LPN-MS",
+    page_icon="🔬",
     layout="wide",
     initial_sidebar_state="expanded",
     menu_items={
         "Get Help": "https://github.com",
         "Report a bug": "https://github.com",
-        "About": "Application de simulation scientifique avancée v2.0.0"
+        "About": "Application de simulation scientifique avancée v2.0.0 - LPN-MS"
     }
 )
 
@@ -136,7 +136,7 @@ with st.sidebar:
             <div class="logo-pro">PRO</div>
         </div>
     </div>
-    <div class="sidebar-chip">LABORATOIRE QUANTIQUE</div>
+    <div class="sidebar-chip">LPN-MS</div>
     <div class="sidebar-intro">Système de simulation avancé • Style cyberpunk • Interface premium</div>
     """, unsafe_allow_html=True)
 
@@ -156,7 +156,7 @@ with st.sidebar:
     # ════════════════════════════════════════
     # 📊 MODULES PHYSIQUE
     # ════════════════════════════════════════
-    st.markdown('<div class="sidebar-section-label">⚛️ Physique Quantique</div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-section-label">⚛️ Physique Numérique</div>', unsafe_allow_html=True)
     with st.expander("Modules Physique", expanded=True):
         modules_physique = {
             "Profil Gaussien":    ("📊", "Profil Gaussien"),
@@ -236,7 +236,7 @@ with st.sidebar:
     <div style="text-align: center; margin-top: 20px; padding-top: 10px; border-top: 1px solid rgba(200,216,255,0.2);">
         <small style="color: rgba(160,180,255,0.5);">
             <strong>v2.0.0</strong> | Calcul Scientifique PRO<br>
-            Mode Production • Laboratoire Quantique
+            Mode Production • LPN-MS
         </small>
     </div>
     """, unsafe_allow_html=True)
@@ -249,14 +249,14 @@ def page_accueil():
     st.markdown("""
     <div class="hero-card">
         <div class="hero-topbar">
-            <span class="hero-tag">Système quantique</span>
+            <span class="hero-tag">Système LPN-MS</span>
             <div class="hero-badges">
                 <span>Mode PRO</span>
             </div>
         </div>
         <div class="hero-title-block">
-            <h1>Application de <span>Calcul Scientifique PRO</span></h1>
-            <p>Explorez l’univers caché derrière chaque équation. Visualisez des simulations néon, des courbes dynamiques et une interface laboratoire avancée.</p>
+            <h1>Application de <span>Calcul Scientifique PRO - LPN-MS</span></h1>
+            <p>Explorez l’univers caché derrière chaque équation avec LPN-MS. Visualisez des simulations néon, des courbes dynamiques et une interface laboratoire avancée.</p>
         </div>
         <div class="hero-actions">
             <div class="hero-action-pill">✔ Système stabilisé</div>
@@ -274,7 +274,7 @@ def page_accueil():
         args=("Profil Gaussien",)
     )
 
-    st.markdown('<div class="hero-subline">Fond spatial animé • Laboratoire quantique</div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero-subline">Fond spatial animé • LPN-MS</div>', unsafe_allow_html=True)
 
     x = np.linspace(-4, 4, 60)
     y = np.linspace(-4, 4, 60)
@@ -316,7 +316,7 @@ def page_accueil():
     )
     st.plotly_chart(fig, use_container_width=True, config={"displayModeBar": False})
 
-    st.markdown('<div class="hero-chart-note">Hologramme scientifique 3D en temps réel • Effet laboratoire quantique</div>', unsafe_allow_html=True)
+    st.markdown('<div class="hero-chart-note">Hologramme scientifique 3D en temps réel • Effet LPN-MS</div>', unsafe_allow_html=True)
 
     st.markdown('<div class="section-header">Modules d’exploration</div>', unsafe_allow_html=True)
 
